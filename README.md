@@ -128,24 +128,6 @@ npm test
 - Node.js >= 20
 - `python3`, `make`, `g++` (for native tree-sitter bindings)
 
----
-
-## Differences from GitNexus
-
-| Feature | GitNexus | BrainCode CLI |
-|---------|----------|---------------|
-| VS Code MCP | ✓ | ✓ |
-| Claude Code | ✓ | ✗ |
-| Cursor | ✓ | ✗ |
-| Codex | ✓ | ✗ |
-| OpenCode | ✓ | ✗ |
-| Storage dir | `.gitnexus/` | `.braincode/` |
-| Global dir | `~/.gitnexus/` | `~/.braincode/` |
-| Ignore file | `.gitnexusignore` | `.braincodeIgnore` |
-| Env var | `GITNEXUS_HOME` | `BRAINCODE_HOME` |
-
----
-
 ## License
 
 MIT
